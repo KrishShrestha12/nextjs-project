@@ -9,6 +9,16 @@ export default function Home() {
       Hello world
     </h1>
 
+    <h2  className="text-xl font-semibold text-white marjin-top-4">
+      Welcome to Next.js!
+    </h2>
+
+<p className="text-lg text-white mt-4">
+  This is a simple Next.js application with Tailwind CSS styling.
+</p>
+        <p className="text-lg text-white mt-4">
+  You can customize this page and add your own components as needed.
+</p>    
     </div>
 
 
