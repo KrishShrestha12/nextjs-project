@@ -3,13 +3,13 @@
 export default function Home() {
   return (
     <>
-    <div className="flex min-h-screen flex-col items-center justify-between p-24 bg-indigo-500">
+    <div className="flex min-h-screen flex-col items-center justify-center  bg-black">
 
-    <h1 className="text-3xl font-bold underline text-green-800">
+    <h1 className="text-3xl font-bold underline text-red-500   ">
       Hello world
     </h1>
 
-    <h2  className="text-xl font-semibold text-white marjin-top-4">
+    <h2  className="text-xl font-semibold text-white mt-4 ">
       Welcome to Next.js!
     </h2>
 
