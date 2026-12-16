@@ -4,15 +4,30 @@ export default function Home() {
   return (
     <>
 
-    <nav className="bg-gray-800 w-full py-4 px-6">
+    <nav className="bg-gray-800 w-full py-4 px-6 flex justify-between items-center">
 
       <h1 className="text-2xl font-bold text-cyan-500"> 
         Krish
       </h1>
 
 
+<div className="flex gap-4">
+      <a href="Home" className="text-white hover:text-cyan-500"> Home </a>
+      <a href="About" className="text-white hover:text-cyan-500"> About </a>
+      <a href="Projects" className="text-white hover:text-cyan-500"> Projects </a>
+      <a href="Contact" className="text-white hover:text-cyan-500"> Contact </a>  
+        </div>
       </nav>
 
+   
+   
+   
+   
+   
+   
+   
+   
+   
     <div className="flex min-h-screen flex-col  justify-center  bg-black items-start px-6 gap-">
    
     
