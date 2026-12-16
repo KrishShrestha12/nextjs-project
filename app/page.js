@@ -3,21 +3,33 @@
 export default function Home() {
   return (
     <>
-    <div className="flex min-h-screen flex-col items-center justify-center  bg-black">
 
-    <h1 className="text-3xl font-bold underline text-red-500   ">
-      Hello world
+    <nav className="bg-gray-800 w-full py-4 px-6">
+
+      <h1 className="text-2xl font-bold text-cyan-500"> 
+        Krish
+      </h1>
+
+
+      </nav>
+
+    <div className="flex min-h-screen flex-col  justify-center  bg-black items-start px-6 gap-">
+   
+    
+
+    <h1 className="text-2xl font-bold underline text-red-500   ">
+      Hi, I'M Krish Shrestha
     </h1>
 
     <h2  className="text-xl font-semibold text-white mt-4 ">
-      Welcome to Next.js!
+      Beginner Frontend Developer
     </h2>
 
-<p className="text-lg text-white mt-4">
-  This is a simple Next.js application with Tailwind CSS styling.
+<p className="text-lg text-white mt-4 max-w-xl">
+  I am learning web development and exploring new technologies to enhance my skills. I am passionate about creating user-friendly and visually appealing web applications.
 </p>
         <p className="text-lg text-white mt-4">
-  You can customize this page and add your own components as needed.
+  
 </p>    
     </div>
 
