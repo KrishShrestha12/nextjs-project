@@ -11,7 +11,7 @@ export default function Home() {
       </h1>
 
 
-<div className="flex gap-4">
+<div className="flex gap-8    ">
       <a href="Home" className="text-white hover:text-cyan-500"> Home </a>
       <a href="About" className="text-white hover:text-cyan-500"> About </a>
       <a href="Projects" className="text-white hover:text-cyan-500"> Projects </a>
@@ -40,13 +40,31 @@ export default function Home() {
       Beginner Frontend Developer
     </h2>
 
-<p className="text-lg text-white mt-4 max-w-xl">
+<p className="text-lg text-white mt-4 max-w-xl leading-relaxed">
   I am learning web development and exploring new technologies to enhance my skills. I am passionate about creating user-friendly and visually appealing web applications.
 </p>
         <p className="text-lg text-white mt-4">
   
-</p>    
+</p>  
     </div>
+
+
+
+<div id="about" className="bg-gray-900 text-white py-20 px-10">
+
+  <h1 className="text-3xl font-bold text-cyan-500 mb-6">
+    About Me
+  </h1>
+
+  <p className="text-lg text-gray-300 max-w-2xl leading-relaxed">
+    Hello! I'm Krish Shrestha. I'm a beginner frontend developer
+    passionate about learning web development. I enjoy creating
+    websites and exploring new technologies. My goal is to become
+    a skilled web developer.
+  </p>
+
+</div>
+
 
 
 
