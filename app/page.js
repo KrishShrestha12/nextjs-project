@@ -104,7 +104,7 @@ export default function Home() {
       </p>
     </div>
 
-    <div className="bg-gray-800 p-6 rounded-xl mt-4 w-105 ">
+    <div className="bg-gray-800 p-6 rounded-xl mt-4 w-105 hover:bg-gray-700 transition duration-300 ">
       
       <h3 className="text-xl font-bold text-cyan-400 mb-3">   
         Web Development Training 
@@ -115,7 +115,7 @@ export default function Home() {
         </p>
     </div>
 
-    <div className="bg-gray-800 p-6 rounded-xl mt-4 w-105">
+    <div className="bg-gray-800 p-6 rounded-xl mt-4 w-105 hover:bg-gray-700 transition duration-300 ">
 
       <h3 className="text-xl font-bold text-cyan-400 mb-3">
         Sports & Leadership
@@ -127,7 +127,7 @@ export default function Home() {
       </div>
 
     
-    <div className="bg-gray-800 p-6 rounded-xl mt-4 w-105">
+    <div className="bg-gray-800 p-6 rounded-xl mt-4 w-105 hover:bg-gray-700 transition duration-300">
 
       <h3 className="text-xl font-bold text-cyan-400 mb-3">
         Business & Entrepreneurship
