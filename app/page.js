@@ -16,6 +16,7 @@ export default function Home() {
       <a href="About" className="text-white hover:text-cyan-500"> About </a>
       <a href="Projects" className="text-white hover:text-cyan-500"> Projects </a>
       <a href="Contact" className="text-white hover:text-cyan-500"> Contact </a>  
+      <a href="Achievements" className="text-white hover:text-cyan-500"> Achievements </a>
         </div>
       </nav>
 
@@ -66,10 +67,46 @@ export default function Home() {
 </div>
 
 
+<div id="projects" className="bg-gray-800 text-white  py-20 px-10 flex flex-col items-center">
+  <h2 className="text-3xl font-bold text-cyan-500 mb-4">My Projects</h2>
+  <p>Here are my projects.</p>
+
+  <h3 className="text-xl font-bold mb-3 mt-4">
+  Luxury Cars Showcase
+</h3>
+
+<p className="text-gray-400">
+  A car showcase website created using HTML and CSS.
+</p>
+
+
+</div>
 
 
 
 
+<div id="achievements" className="bg-gray-900 text-white py-20 px-10 flex flex-col items-center">
+
+ 
+  <h2>My Achievements</h2>
+  
+  <p>Here are some of my achievements.</p>
+
+  
+<div className="bg-gray-800 p-6 rounded-xl">
+
+  <h3 className="text-xl font-bold text-cyan-400 mb-3">
+    3-Month Training Certificate
+  </h3>
+
+  <p className="text-gray-300">
+    Successfully completed a 3-month training program.
+  </p>
+
+</div>
+
+
+</div>
 
 
 
