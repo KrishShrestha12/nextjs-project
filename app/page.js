@@ -115,10 +115,23 @@ export default function Home() {
         </p>
     </div>
 
+    <div className="bg-gray-800 p-6 rounded-xl mt-4 w-105">
+
+      <h3 className="text-xl font-bold text-cyan-400 mb-3">
+        Sports & Leadership
+      </h3>
+
+      <p className="text-grey-400">
+        Served as captain of my college cricket team, developing teamwork and leadership skills while leading the team and also communication skills.
+      </p>
+      </div>
 
 
 
-    
+
+
+
+
  </div>
   
 
