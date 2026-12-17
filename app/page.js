@@ -88,22 +88,40 @@ export default function Home() {
 <div id="achievements" className="bg-gray-900 text-white py-20 px-10 flex flex-col items-center">
 
  
-  <h2>My Achievements</h2>
+  <h2 className="text-3xl font-bold text-cyan-500 mb-4">My Achievements</h2>
   
   <p>Here are some of my achievements.</p>
 
+ <div className="flex justify-between gap-4 mt-6 flex-wrap">
+    <div className="bg-gray-800 p-6 rounded-xl mt-4 ">
+
+      <h3 className="text-xl font-bold text-cyan-400 mb-3">
+        3-Month Training Certificate
+      </h3>
+
+      <p className="text-grey-400">
+        Successfully completed a 3-month training.
+      </p>
+    </div>
+
+    <div className="bg-gray-800 p-6 rounded-xl mt-4 w-105 ">
+      
+      <h3 className="text-xl font-bold text-cyan-400 mb-3">   
+        Web Development Training 
+        </h3>
+
+        <p>
+          Currently undergoing web development training to enhance my skills and knowledge in frontend development.
+        </p>
+    </div>
+
+
+
+
+    
+ </div>
   
-<div className="bg-gray-800 p-6 rounded-xl">
 
-  <h3 className="text-xl font-bold text-cyan-400 mb-3">
-    3-Month Training Certificate
-  </h3>
-
-  <p className="text-gray-300">
-    Successfully completed a 3-month training program.
-  </p>
-
-</div>
 
 
 </div>
