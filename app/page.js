@@ -126,6 +126,24 @@ export default function Home() {
       </p>
       </div>
 
+    
+    <div className="bg-gray-800 p-6 rounded-xl mt-4 w-105">
+
+      <h3 className="text-xl font-bold text-cyan-400 mb-3">
+        Business & Entrepreneurship
+      </h3>
+
+      <p className= "text-gray-300">
+        Building and managing my own perfume business, 
+        Lavender Dreams, Learning about barnding,
+        marketing, product presentation and customer communication.
+
+      </p>
+
+
+    </div>
+
+
 
 
 
