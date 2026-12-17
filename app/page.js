@@ -93,7 +93,7 @@ export default function Home() {
   <p>Here are some of my achievements.</p>
 
  <div className="flex justify-between gap-4 mt-6 flex-wrap">
-    <div className="bg-gray-800 p-6 rounded-xl mt-4 ">
+    <div className="bg-gray-800 p-6 rounded-xl mt-4 hover:bg-gray-700 transition duration-300">
 
       <h3 className="text-xl font-bold text-cyan-400 mb-3">
         3-Month Training Certificate
