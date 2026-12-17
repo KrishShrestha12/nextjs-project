@@ -17,6 +17,7 @@ export default function Home() {
       <a href="Projects" className="text-white hover:text-cyan-500"> Projects </a>
       <a href="Contact" className="text-white hover:text-cyan-500"> Contact </a>  
       <a href="Achievements" className="text-white hover:text-cyan-500"> Achievements </a>
+      <a href="Skills" className="text-white hover:text-red-500"> Skills </a>
         </div>
       </nav>
 
@@ -92,8 +93,8 @@ export default function Home() {
   
   <p>Here are some of my achievements.</p>
 
- <div className="flex justify-between gap-4 mt-6 flex-wrap">
-    <div className="bg-gray-800 p-6 rounded-xl mt-4 hover:bg-gray-700 transition duration-300">
+ <div className="flex flex-4 gap-4 mt-6">
+    <div className="bg-gray-800 p-6 rounded-xl mt-4 hover:bg-gray-700 transition hover:w-125 duration-300">
 
       <h3 className="text-xl font-bold text-cyan-400 mb-3">
         3-Month Training Certificate
@@ -104,7 +105,7 @@ export default function Home() {
       </p>
     </div>
 
-    <div className="bg-gray-800 p-6 rounded-xl mt-4 w-105 hover:bg-gray-700 transition duration-300 ">
+    <div className="bg-gray-800 p-6 rounded-xl mt-4 w-105 hover:bg-gray-700 hover:w-125 transition duration-300 ">
       
       <h3 className="text-xl font-bold text-cyan-400 mb-3">   
         Web Development Training 
@@ -115,7 +116,7 @@ export default function Home() {
         </p>
     </div>
 
-    <div className="bg-gray-800 p-6 rounded-xl mt-4 w-105 hover:bg-gray-700 transition duration-300 ">
+    <div className="bg-gray-800 p-6 rounded-xl mt-4 w-105 hover:bg-gray-700 hover:w-125 transition duration-300 ">
 
       <h3 className="text-xl font-bold text-cyan-400 mb-3">
         Sports & Leadership
@@ -124,40 +125,36 @@ export default function Home() {
       <p className="text-grey-400">
         Served as captain of my college cricket team, developing teamwork and leadership skills while leading the team and also communication skills.
       </p>
-      </div>
+    </div>
 
     
-    <div className="bg-gray-800 p-6 rounded-xl mt-4 w-105 hover:bg-gray-700 transition duration-300">
-
+    <div className="bg-gray-800 p-6 rounded-xl mt-4 w-105 hover:bg-gray-700 hover:w-125  transition duration-300">
       <h3 className="text-xl font-bold text-cyan-400 mb-3">
         Business & Entrepreneurship
       </h3>
 
       <p className= "text-gray-300">
-        Building and managing my own perfume business, 
-        Lavender Dreams, Learning about barnding,
-        marketing, product presentation and customer communication.
-
+        Building and managing my own perfume business, Lavender Dreams, Learning about barnding, product presentation and customer communication.
       </p>
-
-
     </div>
-
-
-
-
-
-
-
-
- </div>
+  </div>
   
-
-
 
 </div>
 
 
+
+<div id="Skills" classsName="bg-black text-white py-20 px-10 flex flex-col items-center"> 
+
+  <h2 className="text3xl font-bold text-cyan-500 mb-6">
+    My Skills
+  </h2>
+
+<p>
+  Technologies I'm learning and working with.
+</p>
+
+</div>
 
     
     </>
